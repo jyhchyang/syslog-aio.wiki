@@ -57,19 +57,19 @@ Instalation is complete.
 
 5. Login with the userid you have created and check the ip address:
 
-alpine:~$ ip a
-1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
-    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
-    inet 127.0.0.1/8 scope host lo
-       valid_lft forever preferred_lft forever
-    inet6 ::1/128 scope host 
-       valid_lft forever preferred_lft forever
-2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
-    link/ether 08:00:27:15:a4:9a brd ff:ff:ff:ff:ff:ff
-    inet 192.168.1.128/24 scope global eth0
-       valid_lft forever preferred_lft forever
-    inet6 fe80::a00:27ff:fe15:a49a/64 scope link 
-       valid_lft forever preferred_lft forever
+> alpine:~$ ip a
+> 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+>     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+>     inet 127.0.0.1/8 scope host lo
+>        valid_lft forever preferred_lft forever
+>     inet6 ::1/128 scope host 
+>        valid_lft forever preferred_lft forever
+> 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
+>     link/ether 08:00:27:15:a4:9a brd ff:ff:ff:ff:ff:ff
+>     inet 192.168.1.128/24 scope global eth0
+>        valid_lft forever preferred_lft forever
+>     inet6 fe80::a00:27ff:fe15:a49a/64 scope link 
+>        valid_lft forever preferred_lft forever
 
 # Install Docker on Alpine
 
