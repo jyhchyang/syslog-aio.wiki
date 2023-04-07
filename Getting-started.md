@@ -84,20 +84,25 @@ $ su
 http://dl-cdn.alpinelinux.org/alpine/latest-stable/community
 ```
 
-3. To install Docker on Alpine Linux, run `apk add --update docker openrc`.
+3. Run a system update and upgrade
+```
+# apk update && apk upgrade --available 
+```
 
-4. To start the Docker daemon at boot, run `rc-update add docker boot`.
+4. To install Docker on Alpine Linux, run `apk add --update docker openrc`.
 
-5. To start the Docker daemon manually, run `service docker start`.
+5. To start the Docker daemon at boot, run `rc-update add docker boot`.
 
-6. Execute `service docker status` to ensure the status is running.
+6. To start the Docker daemon manually, run `service docker start`.
 
-7. Add 'docker-compose' in the 'Community' repository:
+7. Execute `service docker status` to ensure the status is running.
+
+8. Add 'docker-compose' in the 'Community' repository:
 ```
 apk add docker-compose
 ```
 
-8. Check docker-compose version:
+9. Check docker-compose version:
 ```
 # docker-compose version
 docker-compose version 1.29.2, build unknown
