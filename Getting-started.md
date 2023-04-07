@@ -1,8 +1,6 @@
 Welcome to the syslog-aio wiki!
 
-# Getting started
-
-## Create a VM using alpine linux
+# Create a VM using alpine linux
 
 1. Create a VM on VirtualBox. Choose Linux as its type, Linux 64-bit as its version.
 
@@ -73,7 +71,7 @@ alpine:~$ ip a
     inet6 fe80::a00:27ff:fe15:a49a/64 scope link 
        valid_lft forever preferred_lft forever
 
-## Install Docker on Alpine
+# Install Docker on Alpine
 
 1. Open the APK repository configuration file:
 ```
